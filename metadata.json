@@ -1,0 +1,8 @@
+{
+  "name": "포근 스도쿠",
+  "description": "LEVEL 1부터 10까지 단계별 10개 게임을 즐기고, 5가지 귀여운 일러스트 테마와 완성 시간 기록 메뉴를 지원하는 두뇌 트레이닝 스도쿠 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
